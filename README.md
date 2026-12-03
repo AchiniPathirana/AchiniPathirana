@@ -99,8 +99,8 @@ A deep learning project for classifying land-use and land-cover categories using
 July 2024 - June 2025
 
 - Developed and maintained full-stack web applications.
-- Led development activities for HotelMate AI.
-- Contributed to SecurePassAI and Embryo projects.
+- Led development activities for HotelMate AI and SecurePassAI.
+- Contributed to HotelMate AI and Embryo projects.
 - Implemented REST API integrations, authentication, notifications, and administrative features.
 - Participated in testing, deployment, debugging, and technical documentation.
 
